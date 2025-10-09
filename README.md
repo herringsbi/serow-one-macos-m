@@ -41,7 +41,7 @@ macOS may block the first launch because the app isn’t from the App Store.
 
 - **macOS:** 12 Monterey or later (Apple Silicon M-series or Intel 64-bit)  
 - **RAM:** 4 GB minimum (8 GB recommended)  
-- **Disk Space:** At least 500 MB free  
+- **Disk Space:** At least 60 MB free  
 
 > **Note:** For Windows or Linux installers, visit [serow.app](https://serow.app) and open **Docs & Downloads**.
 
